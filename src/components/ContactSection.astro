@@ -1,0 +1,239 @@
+---
+const whatsappHref = 'https://wa.me/5493815898465';
+---
+
+<section id="contacto" class="scroll-mt-20 lg:scroll-mt-24 border-t border-outline-variant bg-surface py-14 lg:py-24">
+  <div class="max-w-6xl mx-auto px-5 md:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start">
+      <!-- Left Column: Direct Contact Card -->
+      <div
+        data-reveal
+        class="calm-card lg:col-span-5 rounded-xl bg-surface-container border border-outline-variant p-6 lg:p-10 flex flex-col gap-5 lg:gap-6"
+      >
+        <div class="flex flex-col gap-2 lg:gap-3">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+            Atención directa y urgente
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            Si necesitás acompañamiento inmediato o querés hacer una consulta con calma, podés comunicarte directamente conmigo.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-4 py-4 border-y border-outline-variant">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-xl text-primary" aria-hidden="true">call</span>
+            <div>
+              <p class="font-body text-label-sm uppercase text-on-surface-variant">Teléfono directo</p>
+              <a
+                href="tel:+5493815898465"
+                class="font-title text-title-lg text-on-surface tabular-nums hover:text-primary transition-colors duration-state-change"
+              >
+                381 589-8465
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-xl text-secondary" aria-hidden="true">location_on</span>
+            <div>
+              <p class="font-body text-label-sm uppercase text-on-surface-variant">Ubicación</p>
+              <p class="font-body text-body-md text-on-surface">San Miguel de Tucumán</p>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3.5 lg:py-4 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>Escribir por WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Right Column: Calm, Spacious Contact Form -->
+      <div
+        data-reveal
+        style="--reveal-delay: 100ms"
+        class="calm-card lg:col-span-7 rounded-xl bg-surface-container-low border border-outline-variant p-6 lg:p-10"
+      >
+        <form id="contact-form" class="flex flex-col gap-5 lg:gap-6">
+          <label class="flex flex-col gap-2">
+            <span class="font-body text-label-lg text-on-surface">Nombre</span>
+            <input
+              type="text"
+              name="name"
+              required
+              autocomplete="name"
+              placeholder="Tu nombre completo"
+              class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary"
+            />
+          </label>
+
+          <div class="flex flex-col gap-2">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+              <label class="flex flex-col gap-2">
+                <span class="font-body text-label-lg text-on-surface">Email</span>
+                <input
+                  id="contact-email"
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="tu@email.com"
+                  aria-describedby="contact-method-hint contact-method-error"
+                  class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change"
+                />
+              </label>
+
+              <label class="flex flex-col gap-2">
+                <span class="font-body text-label-lg text-on-surface">Teléfono</span>
+                <input
+                  id="contact-phone"
+                  type="tel"
+                  name="phone"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="Ej. 381 589-8465"
+                  aria-describedby="contact-method-hint contact-method-error"
+                  class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change"
+                />
+              </label>
+            </div>
+
+            <p id="contact-method-hint" class="font-body text-xs text-on-surface-variant">
+              Ingresá al menos un email o un teléfono para poder responder tu consulta.
+            </p>
+            <p id="contact-method-error" class="hidden font-body text-sm text-error" role="alert">
+              Por favor, completá al menos tu email o tu teléfono para enviar la consulta.
+            </p>
+          </div>
+
+          <label class="flex flex-col gap-2">
+            <span class="font-body text-label-lg text-on-surface">Tipo de consulta</span>
+            <select
+              name="inquiryType"
+              class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+            >
+              <option value="urgente">Atención urgente en sala velatoria</option>
+              <option value="consulta">Consulta sobre el servicio</option>
+              <option value="coordinacion">Coordinación con empresa fúnebre</option>
+              <option value="otro">Otro motivo</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-2">
+            <span class="font-body text-label-lg text-on-surface">Mensaje</span>
+            <textarea
+              name="message"
+              rows="4"
+              placeholder="Contame brevemente cómo puedo acompañarte o en qué sala velatoria se encuentran..."
+              class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:border-primary focus:ring-1 focus:ring-primary"
+            ></textarea>
+          </label>
+
+          <div class="flex flex-col md:flex-row md:flex-wrap md:items-center md:justify-between gap-3 md:gap-4 pt-1 lg:pt-2">
+            <button
+              type="submit"
+              class="w-full md:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 md:px-8 py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              Enviar consulta
+            </button>
+
+            <p
+              id="form-feedback"
+              class="hidden font-body text-body-md text-secondary text-center md:text-left"
+              role="status"
+              aria-live="polite"
+            >
+              Gracias por escribir. Me pondré en contacto a la brevedad.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  const emailInput = document.getElementById('contact-email') as HTMLInputElement | null;
+  const phoneInput = document.getElementById('contact-phone') as HTMLInputElement | null;
+  const methodError = document.getElementById('contact-method-error');
+  const feedback = document.getElementById('form-feedback');
+
+  const CONTACT_REQUIRED_MSG = 'Ingresá al menos un email o un teléfono para poder responderte.';
+
+  const hasContactMethod = () => {
+    const email = emailInput?.value.trim() ?? '';
+    const phone = phoneInput?.value.trim() ?? '';
+    return email.length > 0 || phone.length > 0;
+  };
+
+  const setMethodErrorState = (showError: boolean) => {
+    if (!emailInput || !phoneInput || !methodError) return;
+
+    if (showError) {
+      methodError.classList.remove('hidden');
+      emailInput.setAttribute('aria-invalid', 'true');
+      phoneInput.setAttribute('aria-invalid', 'true');
+      emailInput.classList.add('border-error');
+      phoneInput.classList.add('border-error');
+    } else {
+      methodError.classList.add('hidden');
+      emailInput.removeAttribute('aria-invalid');
+      phoneInput.removeAttribute('aria-invalid');
+      emailInput.classList.remove('border-error');
+      phoneInput.classList.remove('border-error');
+    }
+  };
+
+  const syncContactValidity = () => {
+    if (!emailInput || !phoneInput) return;
+
+    if (hasContactMethod()) {
+      emailInput.setCustomValidity('');
+      phoneInput.setCustomValidity('');
+      setMethodErrorState(false);
+    } else {
+      emailInput.setCustomValidity(CONTACT_REQUIRED_MSG);
+      phoneInput.setCustomValidity('');
+    }
+  };
+
+  if (form && emailInput && phoneInput && feedback) {
+    syncContactValidity();
+
+    const handleContactInput = () => {
+      feedback.classList.add('hidden');
+      syncContactValidity();
+    };
+
+    emailInput.addEventListener('input', handleContactInput);
+    phoneInput.addEventListener('input', handleContactInput);
+
+    emailInput.addEventListener('invalid', () => {
+      if (!hasContactMethod()) {
+        setMethodErrorState(true);
+      }
+    });
+
+    form.addEventListener('submit', (event) => {
+      syncContactValidity();
+
+      if (!hasContactMethod()) {
+        event.preventDefault();
+        setMethodErrorState(true);
+        emailInput.reportValidity();
+        return;
+      }
+
+      event.preventDefault();
+      setMethodErrorState(false);
+      feedback.classList.remove('hidden');
+      form.reset();
+      syncContactValidity();
+    });
+  }
+</script>

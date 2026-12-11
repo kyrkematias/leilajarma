@@ -1,0 +1,75 @@
+---
+const whatsappHref = 'https://wa.me/5493815898465';
+---
+
+<section class="relative overflow-hidden bg-surface px-5 md:px-6 pt-10 pb-14 lg:pt-20 lg:pb-28">
+  <!-- Mobile Background Image -->
+  <div class="lg:hidden pointer-events-none absolute inset-0" aria-hidden="true">
+    <img
+      src="/images/calas.jpg"
+      alt=""
+      class="h-full w-full object-cover object-center opacity-60"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-surface/70 via-surface/40 to-surface/85"></div>
+  </div>
+
+  <div class="relative z-10 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-x-14 lg:gap-y-10 items-center">
+    <!-- Intro & Actions -->
+    <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 flex flex-col gap-5 lg:gap-6">
+      <p class="font-body text-label-sm uppercase text-primary tracking-widest">
+        TANATOESTÉTICA Y ACOMPAÑAMIENTO
+      </p>
+
+      <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+        Cuidar la última imagen es honrar toda una vida.
+      </h1>
+
+      <p class="font-body text-body-md lg:text-body-lg text-on-surface/85 lg:text-on-surface-variant max-w-prose text-pretty">
+        Acompañamiento sereno y especializado en maquillaje restaurativo y cuidado post-mortem en San Miguel de Tucumán, para que las familias puedan despedirse en paz.
+      </p>
+
+      <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3 sm:gap-4 pt-1 lg:pt-2">
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 lg:px-7 py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>Contactar por WhatsApp</span>
+        </a>
+
+        <a
+          href="#el-oficio"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-outline-variant bg-surface/90 lg:bg-surface text-on-surface px-6 lg:px-7 py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          <span>Conocer mi trabajo</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Hero Image -->
+    <div class="hidden lg:block lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2" data-reveal style="--reveal-delay: 120ms">
+      <div class="calm-card rounded-xl overflow-hidden border border-outline-variant bg-surface-container">
+        <img
+          src="/images/calas.jpg"
+          alt="Calas blancas junto a manos que se sostienen con suavidad bajo luz cálida sobre lino natural"
+          class="w-full aspect-[3/4] object-cover"
+          loading="eager"
+        />
+      </div>
+    </div>
+
+    <!-- Pull-Quote Card -->
+    <blockquote
+      data-reveal
+      style="--reveal-delay: 140ms"
+      class="calm-card lg:col-span-7 lg:col-start-1 lg:row-start-2 rounded-lg bg-surface-container/90 lg:bg-surface-container border border-outline-variant p-6 lg:p-7"
+    >
+      <p class="font-headline italic text-title-lg text-on-surface text-pretty">
+        “Cuando el rostro recupera su calma, el abrazo de despedida se vuelve más liviano y el recuerdo queda en paz.”
+      </p>
+    </blockquote>
+  </div>
+</section>

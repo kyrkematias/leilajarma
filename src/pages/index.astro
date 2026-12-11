@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import AboutSection from '../components/AboutSection.astro';
+import ServicesSection from '../components/ServicesSection.astro';
+import StorySection from '../components/StorySection.astro';
+import FaqSection from '../components/FaqSection.astro';
+import ContactSection from '../components/ContactSection.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <Header />
+  <main class="flex-1">
+    <Hero />
+    <AboutSection />
+    <ServicesSection />
+    <StorySection />
+    <FaqSection />
+    <ContactSection />
+  </main>
+  <Footer />
+</Layout>

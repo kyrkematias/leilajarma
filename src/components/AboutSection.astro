@@ -1,0 +1,60 @@
+---
+const pillars = [
+  {
+    icon: 'volunteer_activism',
+    title: 'Respeto Absoluto',
+    description:
+      'Cada intervención se realiza en silencio, con delicadeza, privacidad y profundo respeto por la historia de la persona y las creencias de su familia.',
+  },
+  {
+    icon: 'spa',
+    title: 'Naturalidad y Esencia',
+    description:
+      'Trabajo con tonos sutiles y fieles a su fisonomía habitual para que quienes la aman la reconozcan en calma, sin excesos ni artificios.',
+  },
+  {
+    icon: 'handshake',
+    title: 'Contención a la Familia',
+    description:
+      'Escucho tus deseos y detalles particulares —su peinado, su labial de siempre o un gesto característico— para brindarte tranquilidad en cada paso.',
+  },
+];
+---
+
+<section id="el-oficio" class="scroll-mt-20 lg:scroll-mt-24 border-t border-outline-variant bg-surface py-14 lg:py-24">
+  <div class="max-w-6xl mx-auto px-5 md:px-6 flex flex-col gap-8 lg:gap-12">
+    <div class="max-w-3xl mx-auto text-center flex flex-col gap-4 lg:gap-6">
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+        Mucho más que técnica: un gesto de humanidad
+      </h2>
+      <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty">
+        Desde la psicología del duelo, la última imagen que guardamos de quien amamos tiene un valor profundo. Cuando una enfermedad prolongada o un momento difícil deja huellas en el rostro, el encuentro final puede resultar abrumador para quienes quedan.
+      </p>
+      <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty">
+        La tanatoestética busca devolver serenidad, suavidad y naturalidad. No se trata de transformar ni ocultar, sino de restituir la expresión apacible de la persona para acompañar a su familia en un adiós digno y amoroso.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 items-stretch">
+      {
+        pillars.map((pillar, index) => (
+          <article
+            data-reveal
+            style={`--reveal-delay: ${index * 90}ms`}
+            class="group calm-card h-full rounded-lg bg-surface-container border border-outline-variant p-6 lg:p-8 flex flex-col gap-3 lg:gap-4"
+          >
+            <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-surface flex items-center justify-center text-secondary border border-outline-variant transition-colors duration-300 group-hover:border-primary/40 group-hover:text-primary">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">
+                {pillar.icon}
+              </span>
+            </div>
+            <header>
+              <h3 class="font-title text-title-lg text-on-surface">{pillar.title}</h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">{pillar.description}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

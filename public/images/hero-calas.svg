@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none" role="img" aria-label="Calas blancas sobre lino natural bajo luz cálida">
+  <defs>
+    <linearGradient id="linenBg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="55%" stop-color="#EFE8DC" />
+      <stop offset="100%" stop-color="#E6DDD0" />
+    </linearGradient>
+    <radialGradient id="candleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 210) rotate(55) scale(360 320)">
+      <stop offset="0%" stop-color="#FFDBC9" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#FAF7F2" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#EFE8DC" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="callaPetal" x1="250" y1="180" x2="390" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#E6DDD0" />
+    </linearGradient>
+    <linearGradient id="callaPetalSecondary" x1="170" y1="300" x2="290" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#E2D9C8" />
+    </linearGradient>
+    <linearGradient id="spadixGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9A86C" />
+      <stop offset="100%" stop-color="#8C5A3C" />
+    </linearGradient>
+    <linearGradient id="sageStem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B8B73" />
+      <stop offset="100%" stop-color="#586751" />
+    </linearGradient>
+  </defs>
+
+  <!-- Linen background -->
+  <rect width="600" height="800" fill="url(#linenBg)" />
+  <rect width="600" height="800" fill="url(#candleGlow)" />
+
+  <!-- Subtle linen drapery folds -->
+  <path d="M-20 560 C140 520, 260 610, 620 530 L620 820 L-20 820 Z" fill="#E6DDD0" opacity="0.55" />
+  <path d="M-20 640 C190 600, 360 675, 620 615 L620 820 L-20 820 Z" fill="#EFE8DC" opacity="0.7" />
+  <path d="M40 120 Q210 155 310 115" stroke="#E2D9C8" stroke-width="1.2" opacity="0.7" />
+  <path d="M350 680 Q470 650 570 695" stroke="#D5CBB8" stroke-width="1.2" opacity="0.6" />
+
+  <!-- Botanical sage stems and leaves -->
+  <path d="M312 405 C304 510, 294 620, 272 765" stroke="url(#sageStem)" stroke-width="10" stroke-linecap="round" />
+  <path d="M235 485 C242 575, 250 665, 240 770" stroke="#6B7A63" stroke-width="8" stroke-linecap="round" />
+  <path d="M362 470 C340 565, 315 655, 298 765" stroke="#6B7A63" stroke-width="6.5" stroke-linecap="round" opacity="0.9" />
+
+  <!-- Sage leaf behind -->
+  <path d="M268 625 C175 565, 130 455, 172 368 C225 435, 265 520, 268 625 Z" fill="#6B7A63" opacity="0.88" />
+  <path d="M172 368 C210 450, 242 535, 268 625" stroke="#FAF7F2" stroke-width="1.4" opacity="0.35" />
+
+  <path d="M305 645 C395 595, 458 495, 432 398 C372 458, 326 540, 305 645 Z" fill="#6B7A63" opacity="0.72" />
+  <path d="M432 398 C386 472, 340 555, 305 645" stroke="#FAF7F2" stroke-width="1.4" opacity="0.3" />
+
+  <!-- Secondary Calla Lily (left) -->
+  <g>
+    <path d="M232 492 C175 462, 152 382, 178 312 C192 276, 224 252, 232 238 C236 276, 266 306, 286 355 C302 395, 278 468, 232 492 Z" fill="url(#callaPetalSecondary)" stroke="#D7CEBE" stroke-width="1.5" />
+    <path d="M232 492 C210 442, 212 375, 244 330 C268 352, 284 415, 232 492 Z" fill="#EFE8DC" opacity="0.75" />
+    <path d="M224 398 C222 368, 226 336, 234 316" stroke="url(#spadixGold)" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  <!-- Primary Calla Lily (center-right) -->
+  <g>
+    <path d="M312 418 C242 385, 216 286, 254 202 C276 154, 324 124, 344 102 C348 148, 396 184, 412 246 C428 308, 382 396, 312 418 Z" fill="url(#callaPetal)" stroke="#DDD3C2" stroke-width="1.6" />
+    <path d="M312 418 C286 354, 294 274, 346 218 C382 252, 396 334, 312 418 Z" fill="#F5F0E6" opacity="0.85" />
+    <path d="M256 218 C275 268, 286 334, 312 418" stroke="#E2D9C8" stroke-width="1.5" opacity="0.8" />
+    <!-- Spadix -->
+    <path d="M318 312 C322 270, 328 228, 338 198" stroke="url(#spadixGold)" stroke-width="9" stroke-linecap="round" />
+  </g>
+
+  <!-- Delicate silk ribbon tying stems -->
+  <path d="M254 612 C275 620, 304 618, 322 608" stroke="#8C5A3C" stroke-width="6" stroke-linecap="round" opacity="0.85" />
+  <path d="M286 618 C264 652, 244 686, 228 712" stroke="#8C5A3C" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+  <path d="M294 616 C318 650, 336 682, 354 706" stroke="#8C5A3C" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Inner quiet editorial frame -->
+  <rect x="24" y="24" width="552" height="752" rx="16" stroke="#E2D9C8" stroke-width="1.2" opacity="0.75" />
+</svg>

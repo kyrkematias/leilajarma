@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none" role="img" aria-label="Leila Jarma, Especialista en Tanatoestética en San Miguel de Tucumán">
+  <defs>
+    <linearGradient id="portraitBg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="60%" stop-color="#EFE8DC" />
+      <stop offset="100%" stop-color="#E6DDD0" />
+    </linearGradient>
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 320) rotate(90) scale(300 240)">
+      <stop offset="0%" stop-color="#FFDBC9" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#FAF7F2" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#EFE8DC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#portraitBg)" />
+  <rect width="600" height="800" fill="url(#softAura)" />
+
+  <!-- Editorial arch frame -->
+  <path d="M84 720 L84 290 C84 168 180 78 300 78 C420 78 516 168 516 290 L516 720 Z" fill="#FAF7F2" stroke="#E2D9C8" stroke-width="1.5" />
+
+  <!-- Subtle botanical branch detail -->
+  <path d="M210 470 C248 410, 276 340, 298 250" stroke="#6B7A63" stroke-width="2.5" stroke-linecap="round" opacity="0.65" />
+  <path d="M298 250 C272 266, 256 292, 260 318 C286 306, 302 280, 298 250 Z" fill="#6B7A63" opacity="0.45" />
+  <path d="M276 330 C306 322, 330 338, 334 362 C304 366, 282 350, 276 330 Z" fill="#6B7A63" opacity="0.4" />
+  <path d="M248 395 C216 385, 198 402, 198 426 C226 430, 246 414, 248 395 Z" fill="#6B7A63" opacity="0.35" />
+
+  <!-- Monogram crest -->
+  <circle cx="300" cy="340" r="96" fill="#EFE8DC" stroke="#D5C8B4" stroke-width="1.2" />
+  <text x="300" y="362" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-style="italic" fill="#8C5A3C" letter-spacing="4">LJ</text>
+
+  <!-- Editorial caption -->
+  <text x="300" y="520" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#2C241E">Leila Jarma</text>
+  <line x1="250" y1="546" x2="350" y2="546" stroke="#E2D9C8" stroke-width="1.5" />
+  <text x="300" y="582" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="2.4" fill="#63584F">TANATOESTÉTICA</text>
+  <text x="300" y="610" text-anchor="middle" font-family="sans-serif" font-size="13" letter-spacing="1.2" fill="#84746C">SAN MIGUEL DE TUCUMÁN</text>
+</svg>

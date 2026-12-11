@@ -1,0 +1,62 @@
+---
+const faqs = [
+  {
+    question: '¿En qué momento conviene contactarte?',
+    answer:
+      'Lo ideal es comunicarse por teléfono o WhatsApp apenas se confirma el fallecimiento o antes del ingreso a la sala velatoria. De ese modo podemos coordinar con la funeraria el momento oportuno, con tiempo y sin apuros, para que la familia reciba a su ser querido ya preparado.',
+    open: true,
+  },
+  {
+    question: '¿En qué zonas de Tucumán realizás el acompañamiento?',
+    answer:
+      'Brindo atención en San Miguel de Tucumán, Yerba Buena, Tafí Viejo, Banda del Río Salí y localidades cercanas del Gran Tucumán. Para traslados dentro de la provincia, coordinamos previamente según disponibilidad horaria.',
+    open: false,
+  },
+  {
+    question: '¿El resultado se ve natural y fiel a la persona?',
+    answer:
+      'Sí. Mi enfoque prioriza siempre la naturalidad. Si la familia lo desea, pueden acercarme una fotografía reciente para respetar su estilo de peinado, su tono habitual y sus rasgos propios, evitando cualquier aspecto artificial.',
+    open: false,
+  },
+  {
+    question: '¿Trabajás en coordinación con cualquier sala velatoria?',
+    answer:
+      'Sí, trabajo de manera independiente y en coordinación respetuosa con las distintas empresas fúnebres y salas velatorias de la provincia. Una vez que me indiques el lugar, me ocupo de articular los detalles necesarios.',
+    open: false,
+  },
+];
+---
+
+<section id="preguntas" class="scroll-mt-20 lg:scroll-mt-24 border-t border-outline-variant bg-surface py-14 lg:py-24">
+  <div class="max-w-3xl mx-auto px-5 md:px-6 flex flex-col gap-8 lg:gap-10">
+    <div class="text-center flex flex-col gap-3">
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+        Preguntas frecuentes
+      </h2>
+      <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty">
+        Respuestas claras para acompañarte con tranquilidad en momentos donde cada decisión importa.
+      </p>
+    </div>
+
+    <div class="divide-y divide-outline-variant border-y border-outline-variant">
+      {
+        faqs.map((item) => (
+          <details class="group py-5 lg:py-6" open={item.open}>
+            <summary class="flex items-center justify-between gap-3 lg:gap-4 cursor-pointer list-none text-on-surface hover:text-primary transition-colors duration-state-change">
+              <span class="font-body text-title-md text-on-surface">{item.question}</span>
+              <span
+                class="material-symbols-outlined text-xl text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0"
+                aria-hidden="true"
+              >
+                expand_more
+              </span>
+            </summary>
+            <div class="pt-3 pr-2 lg:pr-8">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">{item.answer}</p>
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>

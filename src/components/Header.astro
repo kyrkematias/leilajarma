@@ -1,0 +1,109 @@
+---
+const navLinks = [
+  { href: '#el-oficio', label: 'El Oficio' },
+  { href: '#servicios', label: 'Servicios' },
+  { href: '#mi-historia', label: 'Mi Historia' },
+  { href: '#preguntas', label: 'Preguntas' },
+];
+---
+
+<header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+  <div class="max-w-6xl mx-auto px-5 md:px-6 py-3.5 md:py-4 flex items-center justify-between gap-3 md:gap-6">
+    <a
+      href="#"
+      class="font-headline text-title-lg text-on-surface tracking-tight hover:text-primary transition-colors duration-state-change"
+    >
+      Leila Jarma
+    </a>
+
+    <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+      {
+        navLinks.map((item) => (
+          <a
+            href={item.href}
+            class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a
+        href="#contacto"
+        class="inline-flex items-center justify-center gap-2 h-10 md:h-auto rounded-full bg-primary text-on-primary px-4 md:px-6 md:py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      >
+        Contactame
+      </a>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      >
+        <span id="mobile-menu-icon" class="material-symbols-outlined text-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </div>
+
+  <nav
+    id="mobile-nav-drawer"
+    aria-label="Navegación móvil"
+    class="md:hidden hidden border-t border-outline-variant bg-surface-container-low px-5 py-4"
+  >
+    <div class="flex flex-col gap-3">
+      {
+        navLinks.map((item) => (
+          <a
+            href={item.href}
+            class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-primary py-1.5 transition-colors duration-state-change"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </nav>
+</header>
+
+<script>
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const menuIcon = document.getElementById('mobile-menu-icon');
+  const drawer = document.getElementById('mobile-nav-drawer');
+
+  const closeDrawer = () => {
+    if (!drawer || !menuBtn || !menuIcon) return;
+    drawer.classList.add('hidden');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Abrir menú');
+    menuIcon.textContent = 'menu';
+  };
+
+  if (menuBtn && drawer && menuIcon) {
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !drawer.classList.contains('hidden');
+      if (isOpen) {
+        closeDrawer();
+      } else {
+        drawer.classList.remove('hidden');
+        menuBtn.setAttribute('aria-expanded', 'true');
+        menuBtn.setAttribute('aria-label', 'Cerrar menú');
+        menuIcon.textContent = 'close';
+      }
+    });
+
+    drawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !drawer.classList.contains('hidden')) {
+        closeDrawer();
+      }
+    });
+  }
+</script>

@@ -1,0 +1,64 @@
+---
+const services = [
+  {
+    icon: 'water_drop',
+    title: 'Acondicionamiento y Cuidado Facial',
+    description:
+      'Higiene delicada, hidratación profunda de la piel y suavizado cuidadoso de los rasgos faciales para devolver una expresión serena y descansada.',
+  },
+  {
+    icon: 'brush',
+    title: 'Maquillaje Natural y Restaurativo',
+    description:
+      'Corrección cromática sutil y maquillaje adaptado al tono real de la piel, respetando la identidad y los hábitos personales de quien parte.',
+  },
+  {
+    icon: 'content_cut',
+    title: 'Peinado y Presentación',
+    description:
+      'Arreglo del cabello según su estilo habitual, cuidado de manos y uñas, y acomodamiento respetuoso de la vestimenta elegida por la familia.',
+  },
+  {
+    icon: 'schedule',
+    title: 'Coordinación con Salas Velatorias',
+    description:
+      'Articulación directa y discreta con empresas fúnebres y salas velatorias en San Miguel de Tucumán y alrededores, ajustándonos a los tiempos del velatorio.',
+  },
+];
+---
+
+<section id="servicios" class="scroll-mt-20 lg:scroll-mt-24 border-t border-outline-variant bg-surface py-14 lg:py-24">
+  <div class="max-w-6xl mx-auto px-5 md:px-6 flex flex-col gap-8 lg:gap-12">
+    <div class="max-w-2xl flex flex-col gap-3 lg:gap-4">
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+        Servicios de cuidado y preparación
+      </h2>
+      <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty">
+        Cada detalle se adapta con sensibilidad al estado del ser querido y a lo que la familia necesite para ese momento.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 items-stretch">
+      {
+        services.map((service, index) => (
+          <article
+            data-reveal
+            style={`--reveal-delay: ${index * 80}ms`}
+            class="group calm-card h-full rounded-lg bg-surface-container-low border border-outline-variant p-6 lg:p-8 flex flex-col gap-2.5 lg:gap-3"
+          >
+            <div class="flex items-start md:items-center gap-3 text-primary">
+              <span
+                class="material-symbols-outlined text-xl mt-0.5 md:mt-0 shrink-0 transition-transform duration-300 group-hover:scale-105"
+                aria-hidden="true"
+              >
+                {service.icon}
+              </span>
+              <h3 class="font-title text-title-lg text-on-surface">{service.title}</h3>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">{service.description}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
